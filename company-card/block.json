@@ -1,0 +1,11 @@
+{
+  "apiVersion": 2,
+  "name": "my/cta-block",
+  "title": "CTA Block",
+  "category": "widgets",
+  "icon": "megaphone",
+  "editorScript": "file:./build/index.js",
+  "supports": {
+    "html": false
+  }
+}
